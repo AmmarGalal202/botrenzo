@@ -597,5 +597,6 @@ async def on_message(message):
     # السطر ده ضروري جداً عشان أوامر البوت (!news, !clear إلخ) تفضل شغالة
     await bot.process_commands(message)
 
-bot.run('MTUxNzQwODI1ODMwNDkwMTE0MA.G2IIL7.weyxuHzeR2R41bi_Ythdn3NSlJX2zMhcUH1hlY') 
+import os
+bot.run(os.environ['TOKEN']) 
 
